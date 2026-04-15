@@ -1,0 +1,213 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>ECHO - Medical Mode</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "on-secondary-fixed-variant": "#004f4f",
+                        "surface-container-lowest": "#0e0e13",
+                        "on-secondary-container": "#007070",
+                        "on-error-container": "#ffdad6",
+                        "on-primary-fixed": "#2c0051",
+                        "on-primary": "#480081",
+                        "on-surface": "#e4e1e9",
+                        "on-secondary-fixed": "#002020",
+                        "inverse-on-surface": "#303036",
+                        "surface-bright": "#39383e",
+                        "primary-fixed": "#efdbff",
+                        "secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#6700b5",
+                        "tertiary-container": "#ca0016",
+                        "tertiary": "#ffb4ab",
+                        "surface-variant": "#35343a",
+                        "on-tertiary-fixed-variant": "#93000c",
+                        "on-surface-variant": "#cfc2d7",
+                        "inverse-primary": "#8422dc",
+                        "on-tertiary-container": "#ffd8d4",
+                        "tertiary-fixed-dim": "#ffb4ab",
+                        "on-tertiary": "#690006",
+                        "tertiary-fixed": "#ffdad6",
+                        "surface-container-highest": "#35343a",
+                        "primary": "#dcb8ff",
+                        "inverse-surface": "#e4e1e9",
+                        "secondary-fixed": "#00fbfb",
+                        "primary-fixed-dim": "#dcb8ff",
+                        "on-secondary": "#003737",
+                        "primary-container": "#8a2be2",
+                        "on-background": "#e4e1e9",
+                        "error-container": "#93000a",
+                        "on-tertiary-fixed": "#410002",
+                        "secondary-fixed-dim": "#00dddd",
+                        "outline-variant": "#4c4354",
+                        "surface-container-low": "#1b1b20",
+                        "on-primary-container": "#eed9ff",
+                        "surface-tint": "#dcb8ff",
+                        "surface-dim": "#131318",
+                        "error": "#ffb4ab",
+                        "surface": "#131318",
+                        "background": "#131318",
+                        "on-error": "#690005",
+                        "secondary-container": "#00fbfb",
+                        "surface-container": "#1f1f25",
+                        "surface-container-high": "#2a292f",
+                        "outline": "#988ca0"
+                    },
+                    fontFamily: {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(53, 52, 58, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .glow-violet {
+            box-shadow: 0 0 20px rgba(138, 43, 226, 0.3);
+        }
+        .glow-red {
+            box-shadow: 0 0 20px rgba(255, 49, 49, 0.4);
+        }
+        .kinetic-bg {
+            background: radial-gradient(circle at 50% -20%, rgba(138, 43, 226, 0.15), transparent 70%),
+                        radial-gradient(circle at 0% 100%, rgba(0, 255, 255, 0.05), transparent 50%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body selection:bg-primary/30 min-h-screen overflow-x-hidden kinetic-bg">
+<!-- Top Navigation Shell -->
+<header class="fixed top-0 w-full px-6 py-4 bg-transparent backdrop-blur-xl z-[100] flex justify-between items-center w-full max-w-screen-xl mx-auto">
+<div class="flex items-center gap-2 text-purple-400 dark:text-purple-300">
+<span class="material-symbols-outlined text-xl" data-icon="signal_cellular_alt" style="">signal_cellular_alt</span>
+<span class="text-2xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-blue-400 font-headline uppercase" style=""><h1 class="text-2xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-blue-400 font-headline cursor-text" spellcheck="false" data-stitch-added-classes="cursor-text" style="--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246 / 0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; background-image: linear-gradient(to right, rgb(192, 132, 252), rgb(96, 165, 250)); --tw-gradient-from: #c084fc; --tw-gradient-to: #60a5fa; --tw-gradient-stops: #c084fc , #60a5fa; text-transform: none; outline: none !important;">SafeHer</h1></span>
+</div>
+<div class="w-10 h-10 rounded-full border border-outline-variant overflow-hidden hover:opacity-80 transition-opacity cursor-pointer">
+<img alt="User Profile Avatar" class="w-full h-full object-cover" data-alt="Portrait of a medical professional with short hair wearing a navy blue scrub top in a minimalist studio setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBz4vYU1zpLR4HK-OjDB7BMLPYMSUe9VeNbZqmeiB1lBfV7-gcQ6iyZqlk-37JYVBWd8urJXY2V-i7XRww26HrEPGgUaPuiA_RFLIiL3UovW2VvLPxdMB3NRx0WIe4c1ry_izW71XAdH_8KzKfccmKgerpHfvrDFiZirzgeXd8xLCxMO33EIqyZA14RV1KLP9HUqAi5v42M6Y9JDDdrFFOxhYhAFO3Frv0n0au4nAQXjZdHSMTuYlZjxURcJoWDZcsp65nZpnl3LeM" style="">
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-lg mx-auto space-y-8">
+<!-- Hero Section -->
+<section class="text-center space-y-2">
+<h1 class="font-headline text-display-md font-black tracking-tight text-white uppercase leading-none" style="">
+                Medical <br> <span class="text-tertiary" style="">Emergency</span>
+</h1>
+<p class="font-label text-xs uppercase tracking-[0.2em] text-outline" style="">System Active • Telemetry Linked</p>
+</section>
+<!-- Rapid Response Options -->
+<section class="grid grid-cols-1 gap-4">
+<button class="glass-panel group relative flex items-center justify-between p-6 rounded-lg border border-white/5 glow-violet transition-all active:scale-95" style="">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="bedtime" style="">bedtime</span>
+</div>
+<span class="font-headline text-xl font-bold tracking-tight text-on-surface" style="">Unconscious</span>
+</div>
+<span class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors" data-icon="arrow_forward_ios" style="">arrow_forward_ios</span>
+</button>
+<button class="glass-panel group relative flex items-center justify-between p-6 rounded-lg border border-white/5 glow-violet transition-all active:scale-95" style="">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="personal_injury" style="">personal_injury</span>
+</div>
+<span class="font-headline text-xl font-bold tracking-tight text-on-surface" style="">Injury</span>
+</div>
+<span class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors" data-icon="arrow_forward_ios" style="">arrow_forward_ios</span>
+</button>
+<button class="glass-panel group relative flex items-center justify-between p-6 rounded-lg border border-white/5 glow-violet transition-all active:scale-95" style="">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-3xl" data-icon="monitor_heart" style="">monitor_heart</span>
+</div>
+<span class="font-headline text-xl font-bold tracking-tight text-on-surface" style="">Chest Pain</span>
+</div>
+<span class="material-symbols-outlined text-primary/40 group-hover:text-primary transition-colors" data-icon="arrow_forward_ios" style="">arrow_forward_ios</span>
+</button>
+</section>
+<!-- Live Status Card -->
+<div class="glass-panel rounded-lg overflow-hidden border border-white/10 glow-red">
+<div class="p-4 bg-tertiary-container/20 flex justify-between items-center">
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></div>
+<span class="font-label text-xs font-bold uppercase tracking-widest text-tertiary" style="">Live Responder</span>
+</div>
+<span class="font-headline font-bold text-lg text-white" style="">2 min away</span>
+</div>
+<div class="relative h-40 bg-surface-container">
+<img class="w-full h-full object-cover opacity-50 grayscale contrast-125" data-alt="Dark stylized satellite map view of city streets with a glowing electric blue neon path leading from an icon to a central point" data-location="San Francisco" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDg-a2SiQsTmSEAgEkBeG-cFIi19llF8M98vvI5xnJBFk50ajhu9YepGQf8z58_fev8MqMxZ3O-AjrLxtq9FyPx_SN2wXpBun9n0TaDK9_jsDtVUdD3Rc6o7zSP9akfjzfngq8uFOcVvbqWTjCnOYLk_xzI8m57hfg3-sFPPoZJ4hQfG3N-pNH6uLb88VBJPHDG9KN8RGsSc_2miMwNhc8uqw7xk2NDlCjVNHcOxLVCNJySR4FUWooxIdc11dZ8Q9dNl2zUxJnnWTg" style="">
+<div class="absolute inset-0 bg-gradient-to-t from-background to-transparent"></div>
+<div class="absolute bottom-4 left-4 flex items-center gap-3">
+<div class="bg-primary p-2 rounded-full">
+<span class="material-symbols-outlined text-on-primary text-sm" data-icon="medical_services" style="font-variation-settings: &quot;FILL&quot; 1;">medical_services</span>
+</div>
+<div>
+<p class="text-[10px] text-outline uppercase tracking-wider" style="">Unit</p>
+<p class="text-xs font-bold text-white" style="">EMS-Delta-09</p>
+</div>
+</div>
+</div>
+<div class="p-5 space-y-4">
+<div class="space-y-2">
+<p class="font-label text-[10px] uppercase tracking-widest text-secondary-fixed" style="">First Aid Instructions</p>
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-secondary-fixed" data-icon="info" style="">info</span>
+<p class="text-sm text-on-surface-variant leading-relaxed" style="">Ensure the patient's airway is clear. Do not move them unless there is immediate danger.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Grid -->
+<section class="grid grid-cols-2 gap-4">
+<button class="flex flex-col items-center justify-center p-6 rounded-lg bg-surface-container-high border border-white/5 hover:bg-surface-container-highest transition-colors active:scale-95" style="">
+<span class="material-symbols-outlined text-primary mb-2 text-3xl" data-icon="call" style="">call</span>
+<span class="font-label text-[10px] uppercase font-bold tracking-tighter text-on-surface" style="">Call Hospital</span>
+</button>
+<button class="flex flex-col items-center justify-center p-6 rounded-lg bg-surface-container-high border border-white/5 hover:bg-surface-container-highest transition-colors active:scale-95" style="">
+<span class="material-symbols-outlined text-primary mb-2 text-3xl" data-icon="share" style="">share</span>
+<span class="font-label text-[10px] uppercase font-bold tracking-tighter text-on-surface" style="">Share Details</span>
+</button>
+</section>
+</main>
+<!-- Bottom Navigation Shell -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-6 pb-8 pt-4 bg-slate-950/40 backdrop-blur-2xl rounded-t-[3rem] border-t border-white/10 shadow-[0_-10px_40px_rgba(138,43,226,0.15)]">
+<div class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-purple-300 transition-all cursor-pointer">
+<span class="material-symbols-outlined text-2xl" data-icon="panorama_fish_eye" style="">panorama_fish_eye</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-purple-300 transition-all cursor-pointer">
+<span class="material-symbols-outlined text-2xl" data-icon="explore" style="">explore</span>
+</div>
+<!-- Central Emergency Action -->
+<div class="relative -top-8">
+<div class="w-16 h-16 rounded-full bg-tertiary-container flex items-center justify-center shadow-[0_0_30px_rgba(202,0,22,0.6)] border-4 border-background active:scale-90 duration-300">
+<span class="material-symbols-outlined text-white text-3xl" data-icon="emergency_home" style="font-variation-settings: &quot;FILL&quot; 1;">emergency_home</span>
+</div>
+</div>
+<div class="flex flex-col items-center justify-center text-purple-400 drop-shadow-[0_0_8px_rgba(138,43,226,0.8)] cursor-pointer">
+<span class="material-symbols-outlined text-2xl" data-icon="hub" style="font-variation-settings: &quot;FILL&quot; 1;">hub</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-purple-300 transition-all cursor-pointer">
+<span class="material-symbols-outlined text-2xl" data-icon="person" style="">person</span>
+</div>
+</nav>
+</body></html>

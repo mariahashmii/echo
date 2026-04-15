@@ -1,0 +1,254 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>ECHO - Your Circle</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;900&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed-variant": "#004f4f",
+              "surface-container-lowest": "#0e0e13",
+              "on-secondary-container": "#007070",
+              "on-error-container": "#ffdad6",
+              "on-primary-fixed": "#2c0051",
+              "on-primary": "#480081",
+              "on-surface": "#e4e1e9",
+              "on-secondary-fixed": "#002020",
+              "inverse-on-surface": "#303036",
+              "surface-bright": "#39383e",
+              "primary-fixed": "#efdbff",
+              "secondary": "#ffffff",
+              "on-primary-fixed-variant": "#6700b5",
+              "tertiary-container": "#ca0016",
+              "tertiary": "#ffb4ab",
+              "surface-variant": "#35343a",
+              "on-tertiary-fixed-variant": "#93000c",
+              "on-surface-variant": "#cfc2d7",
+              "inverse-primary": "#8422dc",
+              "on-tertiary-container": "#ffd8d4",
+              "tertiary-fixed-dim": "#ffb4ab",
+              "on-tertiary": "#690006",
+              "tertiary-fixed": "#ffdad6",
+              "surface-container-highest": "#35343a",
+              "primary": "#dcb8ff",
+              "inverse-surface": "#e4e1e9",
+              "secondary-fixed": "#00fbfb",
+              "primary-fixed-dim": "#dcb8ff",
+              "on-secondary": "#003737",
+              "primary-container": "#8a2be2",
+              "on-background": "#e4e1e9",
+              "error-container": "#93000a",
+              "on-tertiary-fixed": "#410002",
+              "secondary-fixed-dim": "#00dddd",
+              "outline-variant": "#4c4354",
+              "surface-container-low": "#1b1b20",
+              "on-primary-container": "#eed9ff",
+              "surface-tint": "#dcb8ff",
+              "surface-dim": "#131318",
+              "error": "#ffb4ab",
+              "surface": "#131318",
+              "background": "#131318",
+              "on-error": "#690005",
+              "secondary-container": "#00fbfb",
+              "surface-container": "#1f1f25",
+              "surface-container-high": "#2a292f",
+              "outline": "#988ca0"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .soft-grid {
+            background-image: linear-gradient(rgba(138, 43, 226, 0.05) 1px, transparent 1px), 
+                              linear-gradient(90deg, rgba(138, 43, 226, 0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        .glass-card {
+            background: rgba(31, 31, 37, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .status-glow-online {
+            box-shadow: 0 0 15px rgba(0, 251, 251, 0.6);
+        }
+        .status-glow-nearby {
+            box-shadow: 0 0 15px rgba(220, 184, 255, 0.6);
+        }
+        ::-webkit-scrollbar { display: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Shell -->
+<header class="fixed top-0 w-full px-6 py-4 bg-transparent backdrop-blur-xl z-50">
+<div class="flex justify-between items-center w-full max-w-screen-xl mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-purple-400" data-icon="signal_cellular_alt" style="">signal_cellular_alt</span>
+<h1 class="text-2xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-blue-400 font-headline" style=""><h1 class="text-2xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-blue-400 font-headline cursor-text" spellcheck="false" data-stitch-added-classes="cursor-text" style="--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246 / 0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; background-image: linear-gradient(to right, rgb(192, 132, 252), rgb(96, 165, 250)); --tw-gradient-from: #c084fc; --tw-gradient-to: #60a5fa; --tw-gradient-stops: #c084fc , #60a5fa; outline: none !important;">SafeHer</h1></h1>
+</div>
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center overflow-hidden border border-outline-variant/30">
+<img class="w-full h-full object-cover" data-alt="close-up portrait of a stylish man with cinematic blue and purple lighting in a dark futuristic setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA083s_PONnwlw1QNkTFxlvKUuWpUO9vB06VGMu_sWOINMd9bkibhJ7Q5cwhba6KkD_7coSpD2FoFK4xdbQtM8SIxF5YxMnhsA2IBaiAjvNaiUwfTXkbEja-XsTspYJRf5e-eOaj7hRyJN8p6jaY-HqzvsqabgoNljJ_aZSBcnw-mUrwewQlNYJOhx1JF65eumdq6d-rIzLg818es-cvpobzUILThAzFC1131CSTb6q5sM_w7vBBtxWno2gNHnv3Y34gAorMbGB94g" style="">
+</div>
+</div>
+</header>
+<main class="relative min-h-screen pt-24 pb-32 soft-grid">
+<!-- Header Section -->
+<section class="px-6 mb-12">
+<p class="text-[10px] uppercase tracking-[0.2em] text-secondary-fixed-dim font-label mb-2" style="">Network Control</p>
+<h2 class="text-5xl font-bold font-headline tracking-tighter text-on-surface" style="">Your Circle</h2>
+</section>
+<!-- Privacy Toggles (Asymmetric Layout) -->
+<section class="px-6 mb-10">
+<div class="flex gap-3 overflow-x-auto pb-4 no-scrollbar">
+<button class="flex-none px-6 py-3 rounded-full bg-primary-container text-on-primary-container font-medium text-sm border border-primary/20 shadow-[0_0_20px_rgba(138,43,226,0.3)]" style="">
+                    Passive
+                </button>
+<button class="flex-none px-6 py-3 rounded-full bg-surface-container-high text-on-surface-variant font-medium text-sm border border-outline-variant/10" style="">
+                    Context
+                </button>
+<button class="flex-none px-6 py-3 rounded-full bg-surface-container-high text-on-surface-variant font-medium text-sm border border-outline-variant/10" style="">
+                    Temporary
+                </button>
+</div>
+</section>
+<!-- Horizontal Contacts Scroll -->
+<section class="mb-12">
+<div class="flex gap-6 overflow-x-auto px-6 py-4 no-scrollbar">
+<!-- Contact Card 1 -->
+<div class="flex-none w-[280px] glass-card rounded-xl p-6 border border-white/5 relative group">
+<div class="flex justify-between items-start mb-6">
+<div class="relative">
+<img class="w-16 h-16 rounded-2xl object-cover status-glow-online border-2 border-secondary-fixed" data-alt="portrait of a young woman with neon pink highlights in her hair against a dark urban backdrop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoS6ucwAop0ar7VSTIgDiYUJXbgKWJMCudhaUOWI8IWZldSPC183_BHlEmxKXeFfZNFOy_Y2ouiti1eHp0PdASCH1kvFH1ALSBCD6fIi1jhQc0Vo6gAksh_NBMSjb-2DtTQFbmwuZz5S9ybC1h1LqFkEq7j5dRnTkR7WTOt1L6Kn7Ahw2Bm2T5oKow9abEduhqSPg7f1v-bX18xb0o-F7_lecMmeuBsPKBqBTdPmwHeKtmIOEl9r-kYU7ppJLBPcmJyP4JdeBziFw" style="">
+<span class="absolute -bottom-1 -right-1 w-4 h-4 bg-secondary-fixed rounded-full border-2 border-surface"></span>
+</div>
+<span class="text-[10px] font-label uppercase tracking-widest text-secondary-fixed" style="">Online</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-1" style="">Sarah Chen</h3>
+<p class="text-sm text-outline mb-6" style="">Last seen near Shibuya</p>
+<div class="space-y-2">
+<button class="w-full flex items-center justify-between px-4 py-3 bg-white/5 rounded-lg hover:bg-white/10 transition-colors" style="">
+<span class="text-xs font-label uppercase tracking-wider" style="">View location</span>
+<span class="material-symbols-outlined text-sm" data-icon="near_me" style="">near_me</span>
+</button>
+<button class="w-full flex items-center justify-between px-4 py-3 bg-white/5 rounded-lg hover:bg-white/10 transition-colors" style="">
+<span class="text-xs font-label uppercase tracking-wider" style="">Share temporarily</span>
+<span class="material-symbols-outlined text-sm" data-icon="timer" style="">timer</span>
+</button>
+</div>
+</div>
+<!-- Contact Card 2 -->
+<div class="flex-none w-[280px] glass-card rounded-xl p-6 border border-white/5 relative">
+<div class="flex justify-between items-start mb-6">
+<div class="relative">
+<img class="w-16 h-16 rounded-2xl object-cover status-glow-nearby border-2 border-primary" data-alt="moody portrait of a man with spectacles reflecting glowing digital interfaces in a dark room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0Hn7NVXkOfGIUqpv2NyjAxdThMuLu2zUpEtBPXDP68Jqjj2hKRRw2G67m3pY_6bBbGAvE2eukahm0CWFrKawcNUd-e9vY7yq5oaZfVm--iIIegpKlQ1XBWrTsjkUE64cXaJ8yUaolskikQ1uz2AByLXU_KLPGGNvxjhTJnFw8v4XCy8FPA4e6baQZadL6UBM6QPeDUUHZjBtDnNAjIn7WYr5GrNmXm29PayXfUIAy-yV_NVeziBFBEPAFei6TBPstZB8SpBMgr3A" style="">
+<span class="absolute -bottom-1 -right-1 w-4 h-4 bg-primary rounded-full border-2 border-surface"></span>
+</div>
+<span class="text-[10px] font-label uppercase tracking-widest text-primary" style="">Nearby</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-1" style="">Marcus Vane</h3>
+<p class="text-sm text-outline mb-6" style="">0.4 km • Kinetic Void</p>
+<div class="space-y-2">
+<button class="w-full flex items-center justify-between px-4 py-3 bg-primary-container text-on-primary-container rounded-lg" style="">
+<span class="text-xs font-label uppercase tracking-wider font-bold" style="">Always share</span>
+<span class="material-symbols-outlined text-sm" data-icon="all_inclusive" style="font-variation-settings: &quot;FILL&quot; 1;">all_inclusive</span>
+</button>
+<button class="w-full flex items-center justify-between px-4 py-3 bg-white/5 rounded-lg hover:bg-white/10 transition-colors" style="">
+<span class="text-xs font-label uppercase tracking-wider" style="">Manage access</span>
+<span class="material-symbols-outlined text-sm" data-icon="settings" style="">settings</span>
+</button>
+</div>
+</div>
+<!-- Contact Card 3 -->
+<div class="flex-none w-[280px] glass-card rounded-xl p-6 border border-white/5 opacity-60">
+<div class="flex justify-between items-start mb-6">
+<div class="relative">
+<img class="w-16 h-16 rounded-2xl object-cover border-2 border-outline-variant" data-alt="close-up of a woman's face with dramatic shadows and electric blue lighting accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzdWHERfgK5AGJP_vsx6CA5hi9-w13VAle14vboGHwk8CxRwLSDR2LhzOA0KGouI6AFtKuTNhVYBHMLDK9SBKt-7FTf0Dmn1-7c-yTTUnwrfX3e9GkWP2MA65eQXh8ijRDrzBjyz_Vqa0yZ08KPGp_ysgXYSbT7jqBXXRf4D493C4W1Dy2rqmLeDWngCb0lL3yJ5-FUWHoN0yhwEmfalMeGq00nsaAVr-vncfmin7lugAS3Jwhu7g8H3lVteXyeUYd0vJetxmJu-Q" style="">
+</div>
+<span class="text-[10px] font-label uppercase tracking-widest text-outline" style="">Offline</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-1" style="">Elena Rossi</h3>
+<p class="text-sm text-outline mb-6" style="">Last active 4h ago</p>
+<div class="space-y-2">
+<button class="w-full flex items-center justify-between px-4 py-3 bg-white/5 rounded-lg hover:bg-white/10 transition-colors" style="">
+<span class="text-xs font-label uppercase tracking-wider" style="">Ping Circle</span>
+<span class="material-symbols-outlined text-sm" data-icon="notifications" style="">notifications</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Grid (Bento Style) -->
+<section class="px-6 grid grid-cols-2 gap-4">
+<div class="col-span-2 glass-card rounded-2xl p-6 border border-white/5 flex flex-col justify-between aspect-[2/1]">
+<div>
+<h4 class="text-sm font-label uppercase tracking-widest text-outline mb-2" style="">Network Reach</h4>
+<p class="text-4xl font-headline font-bold text-secondary-fixed" style="">12 Active Nodes</p>
+</div>
+<div class="h-12 w-full flex items-end gap-1">
+<div class="flex-1 bg-secondary-fixed/20 h-[40%] rounded-t-sm"></div>
+<div class="flex-1 bg-secondary-fixed/40 h-[60%] rounded-t-sm"></div>
+<div class="flex-1 bg-secondary-fixed/60 h-[85%] rounded-t-sm"></div>
+<div class="flex-1 bg-secondary-fixed/30 h-[50%] rounded-t-sm"></div>
+<div class="flex-1 bg-secondary-fixed/80 h-[95%] rounded-t-sm"></div>
+<div class="flex-1 bg-secondary-fixed h-[70%] rounded-t-sm"></div>
+<div class="flex-1 bg-secondary-fixed/40 h-[30%] rounded-t-sm"></div>
+</div>
+</div>
+<div class="glass-card rounded-2xl p-4 border border-white/5 aspect-square flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-3xl text-primary mb-2" data-icon="security" style="">security</span>
+<p class="text-[10px] font-label uppercase tracking-tighter text-outline" style="">Encrypted</p>
+<p class="text-lg font-headline font-bold" style="">Level 4</p>
+</div>
+<div class="glass-card rounded-2xl p-4 border border-white/5 aspect-square flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-3xl text-tertiary mb-2" data-icon="emergency" style="">emergency</span>
+<p class="text-[10px] font-label uppercase tracking-tighter text-outline" style="">SOS Ready</p>
+<p class="text-lg font-headline font-bold" style="">Idle</p>
+</div>
+</section>
+<!-- Floating Action Button (FAB) -->
+<button class="fixed bottom-28 right-6 w-16 h-16 bg-primary rounded-full flex items-center justify-center text-on-primary shadow-[0_10px_30px_rgba(138,43,226,0.4)] active:scale-90 transition-transform z-40" style="">
+<span class="material-symbols-outlined text-3xl" data-icon="person_add" style="">person_add</span>
+</button>
+</main>
+<!-- Bottom Navigation Shell -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-6 pb-8 pt-4 bg-slate-950/40 backdrop-blur-2xl rounded-t-[3rem] border-t border-white/10 shadow-[0_-10px_40px_rgba(138,43,226,0.15)]">
+<a class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-purple-300 transition-all active:scale-90 duration-300" href="#" style="">
+<span class="material-symbols-outlined text-2xl" data-icon="panorama_fish_eye" style="">panorama_fish_eye</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-purple-300 transition-all active:scale-90 duration-300" href="#" style="">
+<span class="material-symbols-outlined text-2xl" data-icon="explore" style="">explore</span>
+</a>
+<!-- Central Emergency Button -->
+<div class="relative -top-8">
+<button class="w-16 h-16 rounded-full bg-tertiary-container flex items-center justify-center shadow-[0_0_30px_rgba(202,0,22,0.4)] border-4 border-background active:scale-90 transition-all duration-300" style="">
+<span class="material-symbols-outlined text-3xl text-on-tertiary-container" data-icon="emergency_home" style="font-variation-settings: &quot;FILL&quot; 1;">emergency_home</span>
+</button>
+</div>
+<a class="flex flex-col items-center justify-center text-purple-400 drop-shadow-[0_0_8px_rgba(138,43,226,0.8)] scale-110 active:scale-90 duration-300" href="#" style="">
+<span class="material-symbols-outlined text-2xl" data-icon="hub" style="">hub</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-purple-300 transition-all active:scale-90 duration-300" href="#" style="">
+<span class="material-symbols-outlined text-2xl" data-icon="person" style="">person</span>
+</a>
+</nav>
+</body></html>

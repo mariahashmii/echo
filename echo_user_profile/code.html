@@ -1,0 +1,266 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>ECHO - Profile</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed-variant": "#004f4f",
+              "surface-container-lowest": "#0e0e13",
+              "on-secondary-container": "#007070",
+              "on-error-container": "#ffdad6",
+              "on-primary-fixed": "#2c0051",
+              "on-primary": "#480081",
+              "on-surface": "#e4e1e9",
+              "on-secondary-fixed": "#002020",
+              "inverse-on-surface": "#303036",
+              "surface-bright": "#39383e",
+              "primary-fixed": "#efdbff",
+              "secondary": "#ffffff",
+              "on-primary-fixed-variant": "#6700b5",
+              "tertiary-container": "#ca0016",
+              "tertiary": "#ffb4ab",
+              "surface-variant": "#35343a",
+              "on-tertiary-fixed-variant": "#93000c",
+              "on-surface-variant": "#cfc2d7",
+              "inverse-primary": "#8422dc",
+              "on-tertiary-container": "#ffd8d4",
+              "tertiary-fixed-dim": "#ffb4ab",
+              "on-tertiary": "#690006",
+              "tertiary-fixed": "#ffdad6",
+              "surface-container-highest": "#35343a",
+              "primary": "#dcb8ff",
+              "inverse-surface": "#e4e1e9",
+              "secondary-fixed": "#00fbfb",
+              "primary-fixed-dim": "#dcb8ff",
+              "on-secondary": "#003737",
+              "primary-container": "#8a2be2",
+              "on-background": "#e4e1e9",
+              "error-container": "#93000a",
+              "on-tertiary-fixed": "#410002",
+              "secondary-fixed-dim": "#00dddd",
+              "outline-variant": "#4c4354",
+              "surface-container-low": "#1b1b20",
+              "on-primary-container": "#eed9ff",
+              "surface-tint": "#dcb8ff",
+              "surface-dim": "#131318",
+              "error": "#ffb4ab",
+              "surface": "#131318",
+              "background": "#131318",
+              "on-error": "#690005",
+              "secondary-container": "#00fbfb",
+              "surface-container": "#1f1f25",
+              "surface-container-high": "#2a292f",
+              "outline": "#988ca0"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(53, 52, 58, 0.4);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .text-glow-violet {
+            text-shadow: 0 0 10px rgba(220, 184, 255, 0.5);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/30 selection:text-primary min-h-screen pb-32">
+<!-- Top Navigation Bar -->
+<header class="bg-transparent backdrop-blur-xl fixed top-0 w-full px-6 py-4 z-50">
+<div class="flex justify-between items-center w-full max-w-screen-xl mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-purple-400" style="">signal_cellular_alt</span>
+<span class="text-2xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-blue-400 font-headline" style=""><h1 class="text-2xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-blue-400 font-headline cursor-text" spellcheck="false" data-stitch-added-classes="cursor-text" style="--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246 / 0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; background-image: linear-gradient(to right, rgb(192, 132, 252), rgb(96, 165, 250)); --tw-gradient-from: #c084fc; --tw-gradient-to: #60a5fa; --tw-gradient-stops: #c084fc , #60a5fa; outline: none !important;">SafeHer</h1></span>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-slate-500 hover:opacity-80 transition-opacity cursor-pointer" style="">notifications</span>
+<div class="w-10 h-10 rounded-full border-2 border-primary/30 p-0.5 overflow-hidden">
+<img class="w-full h-full object-cover rounded-full" data-alt="portrait of a futuristic woman with subtle cybernetic facial highlights in soft atmospheric purple lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoXEPccP4kUC9Sg1IqgBdHHSOuvz5r_H5w54bn2C0VxumGKibFw_sCLw2qyb4JwIlVhPd-CUSTmd-wkn__FyudhiZKBqfmdIisQR-SyWfTaAdc3hC-cKCNGL1LQpvgPwmo3Yxf6Vp9J6JcB4_qLF3B3mwEfvWl2Wh1UbmBPZpFZA7TIzA6LIfF-7sKR1DskOjVh9ajrUkjYJBci3vQCZ1MwFK8Q4Ice3YBRDLtyBl2eNAbhgeKlSud7tw9gbcbe9--sA9XyX4YR2g" style="">
+</div>
+</div>
+</div>
+</header>
+<main class="max-w-screen-xl mx-auto px-6 pt-24 space-y-12">
+<!-- Profile Header Section -->
+<section class="relative flex flex-col items-center justify-center py-8">
+<div class="relative mb-6">
+<div class="absolute inset-0 bg-primary/20 blur-3xl rounded-full scale-150"></div>
+<div class="relative w-32 h-32 rounded-full p-1 bg-gradient-to-tr from-primary via-secondary-fixed to-primary-container shadow-[0_0_40px_rgba(138,43,226,0.3)]">
+<img class="w-full h-full object-cover rounded-full" data-alt="high resolution close up portrait of a young woman with a focused expression in a dark high-tech environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAl4uR1nG4WwQkjp3bXU5yD0AbHsQShxUt7fx7UIgsQo1kRb1XG2ZIfje0U8o60ByFFEV2KQBTHSSo4J1LvwCsG4yyGjAFyl3TQKocu8u66MXoN0dAGCcra0o4nJS582Sz9ZGNtpAtJlobPxgbMU6mFQjQcDBH-Z2UN4AI9o6jNRPb3gXuYWmhbEODX_FJNuQcZJKT8zBCAstQYsfOu5PLU3xBTixMHdN3dXSc9JbO6UtZoMRwx8qnRakkYATEPsRSvdLMTVsNuI_o" style="">
+</div>
+<div class="absolute -bottom-2 right-2 bg-secondary-container text-on-secondary px-3 py-1 rounded-full text-[10px] font-bold tracking-widest uppercase" style="">Verified</div>
+</div>
+<h1 class="font-headline text-4xl font-bold tracking-tight text-glow-violet" style="">ELARA VANCE</h1>
+<p class="font-label text-slate-500 uppercase tracking-[0.2em] text-[10px] mt-2" style="">UUID: ECHO-992-X</p>
+</section>
+<!-- Medical Info & Emergency Bento Grid -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Medical Stats -->
+<div class="glass-panel p-6 rounded-lg space-y-6">
+<div class="flex items-center justify-between">
+<h2 class="font-headline text-lg font-bold tracking-tight text-primary" style="">MEDICAL OVERLAY</h2>
+<span class="material-symbols-outlined text-slate-500 text-sm" style="">medical_services</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-4 rounded-lg border border-white/5">
+<p class="font-label text-[10px] text-slate-500 uppercase tracking-widest mb-1" style="">Blood Group</p>
+<p class="text-2xl font-headline font-bold text-secondary-fixed" style="">AB-POS</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-lg border border-white/5">
+<p class="font-label text-[10px] text-slate-500 uppercase tracking-widest mb-1" style="">Height/Weight</p>
+<p class="text-2xl font-headline font-bold text-secondary-fixed" style="">172cm / 64kg</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-4 rounded-lg border border-white/5">
+<p class="font-label text-[10px] text-slate-500 uppercase tracking-widest mb-2" style="">Known Allergies</p>
+<div class="flex flex-wrap gap-2">
+<span class="px-2 py-1 bg-tertiary-container/20 text-tertiary text-[10px] font-bold rounded uppercase" style="">Penicillin</span>
+<span class="px-2 py-1 bg-tertiary-container/20 text-tertiary text-[10px] font-bold rounded uppercase" style="">Latex</span>
+</div>
+</div>
+</div>
+<!-- Emergency Contacts -->
+<div class="glass-panel p-6 rounded-lg space-y-6">
+<div class="flex items-center justify-between">
+<h2 class="font-headline text-lg font-bold tracking-tight text-tertiary" style="">EMERGENCY PROTOCOL</h2>
+<span class="material-symbols-outlined text-tertiary text-sm" style="">contact_emergency</span>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-4 bg-surface-container-low p-3 rounded-lg border border-white/5">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-slate-800">
+<img class="w-full h-full object-cover" data-alt="headshot of a middle aged man with graying hair and a kind professional look" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAvfRF5V-SSZ77lNZqXH3EoI3cKA5vFwNFYXlNWP4GUo_CcYJmQbI4qVdxQ63jaFJBZRVN8-KsfvDlGq78NV1hq7U5_EtXOAF3t6htEFMRWjo4YiKqJGEWtzuc48J7Gdse7rcDl_WnZS4ICgWq6VTABQRCitF3z3JbPjy0ASpACj0y5DBMyH-naa_YXY7OXFtlQpiZ1aOO-BmrQ7S8KZilh8QSn4WqCtNilcrs5dfPNdatJCfVVcXR8cZ3edcjRGJgBzKa7bV-1wf8" style="">
+</div>
+<div class="flex-1">
+<p class="font-bold text-sm" style="">Marcus Vance</p>
+<p class="text-xs text-slate-500" style="">Guardian / Next of Kin</p>
+</div>
+<span class="material-symbols-outlined text-primary text-xl" style="">call</span>
+</div>
+<div class="flex items-center gap-4 bg-surface-container-low p-3 rounded-lg border border-white/5">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-slate-800">
+<img class="w-full h-full object-cover" data-alt="portrait of a professional female doctor in a dark medical setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjopRPKWpXZT_Yo4t7EqsxCi2yR2sAzEtnAcBT4V-mTnCmsyicOMG_dsTeB2x7PvkotiKBCZD-4e9F9yaEIZqX3T6AjTmmkVDHPRLV0pNRxppuGDJtqiTm4GCkkf80ju8r7aAKj-mWI10QyMO24XyqBtzwbCEhkoPx21StFoUU4ocZ-wWZCxn3LMk-it8thKQNANamptIMK_LPYJupmkl2yOyYKFaVWf2HUWHJLFTim__mjusnGOQ6eztbrcpFT5XOT-zyRCi-vNo" style="">
+</div>
+<div class="flex-1">
+<p class="font-bold text-sm" style="">Dr. Sarah Chen</p>
+<p class="text-xs text-slate-500" style="">Primary Physician</p>
+</div>
+<span class="material-symbols-outlined text-primary text-xl" style="">chat_bubble</span>
+</div>
+</div>
+</div>
+</section>
+<!-- System Preferences -->
+<section class="glass-panel p-6 rounded-lg">
+<h2 class="font-headline text-lg font-bold tracking-tight text-primary mb-6" style="">SYSTEM PREFERENCES</h2>
+<div class="space-y-6">
+<!-- Toggle 1 -->
+<div class="flex items-center justify-between">
+<div class="space-y-1">
+<p class="font-bold text-sm" style="">Auto-Share Location</p>
+<p class="text-xs text-slate-500" style="">Stream real-time telemetry to emergency nodes</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer" style="">
+<input checked="" class="sr-only peer" type="checkbox">
+<div class="w-11 h-6 bg-slate-800 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- Toggle 2 -->
+<div class="flex items-center justify-between">
+<div class="space-y-1">
+<p class="font-bold text-sm" style="">Offline Cache Mode</p>
+<p class="text-xs text-slate-500" style="">Maintain medical records without active uplink</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer" style="">
+<input class="sr-only peer" type="checkbox">
+<div class="w-11 h-6 bg-slate-800 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+<!-- Toggle 3 -->
+<div class="flex items-center justify-between">
+<div class="space-y-1">
+<p class="font-bold text-sm" style="">Continuous Audio Monitor</p>
+<p class="text-xs text-slate-500" style="">Record environmental noise during distress alerts</p>
+</div>
+<label class="relative inline-flex items-center cursor-pointer" style="">
+<input checked="" class="sr-only peer" type="checkbox">
+<div class="w-11 h-6 bg-slate-800 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-primary-container"></div>
+</label>
+</div>
+</div>
+</section>
+<!-- Privacy & Data -->
+<section class="glass-panel p-6 rounded-lg overflow-hidden relative group">
+<div class="absolute -right-20 -top-20 w-64 h-64 bg-secondary-fixed/5 blur-3xl rounded-full"></div>
+<div class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="space-y-2">
+<h2 class="font-headline text-lg font-bold tracking-tight text-secondary-fixed" style="">PRIVACY &amp; DATA DECRYPTION</h2>
+<p class="text-xs text-slate-400 max-w-md" style="">Your biometric data is encrypted via ECHO Zero-Knowledge Proofs. Third-party entities only receive ephemeral authorization for critical response.</p>
+</div>
+<button class="bg-surface-container-highest hover:bg-white/10 text-white px-6 py-3 rounded-full text-xs font-bold tracking-widest uppercase transition-all flex items-center gap-2 border border-white/10" style="">
+<span class="material-symbols-outlined text-sm" style="">shield_lock</span>
+                    Manage Keys
+                </button>
+</div>
+</section>
+<!-- Danger Zone -->
+<div class="pt-8 text-center">
+<button class="text-tertiary/60 hover:text-tertiary text-[10px] font-bold uppercase tracking-[0.3em] transition-colors" style="">Terminate Digital Persona</button>
+</div>
+</main>
+<!-- Bottom Navigation Bar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-6 pb-8 pt-4 bg-slate-950/40 backdrop-blur-2xl rounded-t-[3rem] border-t border-white/10 shadow-[0_-10px_40px_rgba(138,43,226,0.15)]">
+<a class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-purple-300 transition-all scale-110 active:scale-90 duration-300" href="#" style="">
+<span class="material-symbols-outlined" style="">panorama_fish_eye</span>
+<span class="font-['Inter'] uppercase tracking-[0.05em] text-[10px] mt-1" style="">Status</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-purple-300 transition-all scale-110 active:scale-90 duration-300" href="#" style="">
+<span class="material-symbols-outlined" style="">explore</span>
+<span class="font-['Inter'] uppercase tracking-[0.05em] text-[10px] mt-1" style="">Explore</span>
+</a>
+<!-- Emergency Button Placeholder/Gap -->
+<div class="relative -top-6 w-16 h-16 rounded-full bg-tertiary-container shadow-[0_0_30px_rgba(255,49,49,0.4)] flex items-center justify-center border-4 border-surface shadow-inner group cursor-pointer transition-transform active:scale-90">
+<span class="material-symbols-outlined text-white text-3xl font-bold animate-pulse" style="">sos</span>
+<div class="absolute inset-0 rounded-full border-2 border-tertiary animate-ping opacity-20"></div>
+</div>
+<a class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-purple-300 transition-all scale-110 active:scale-90 duration-300" href="#" style="">
+<span class="material-symbols-outlined" style="">hub</span>
+<span class="font-['Inter'] uppercase tracking-[0.05em] text-[10px] mt-1" style="">Nodes</span>
+</a>
+<a class="flex flex-col items-center justify-center text-purple-400 drop-shadow-[0_0_8px_rgba(138,43,226,0.8)] scale-110 duration-300" href="#" style="">
+<span class="material-symbols-outlined" style="font-variation-settings: &quot;FILL&quot; 1;">person</span>
+<span class="font-['Inter'] uppercase tracking-[0.05em] text-[10px] mt-1" style="">Profile</span>
+</a>
+</nav>
+</body></html>

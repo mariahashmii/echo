@@ -1,0 +1,257 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>ECHO - Nearby Help</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed-variant": "#004f4f",
+              "surface-container-lowest": "#0e0e13",
+              "on-secondary-container": "#007070",
+              "on-error-container": "#ffdad6",
+              "on-primary-fixed": "#2c0051",
+              "on-primary": "#480081",
+              "on-surface": "#e4e1e9",
+              "on-secondary-fixed": "#002020",
+              "inverse-on-surface": "#303036",
+              "surface-bright": "#39383e",
+              "primary-fixed": "#efdbff",
+              "secondary": "#ffffff",
+              "on-primary-fixed-variant": "#6700b5",
+              "tertiary-container": "#ca0016",
+              "tertiary": "#ffb4ab",
+              "surface-variant": "#35343a",
+              "on-tertiary-fixed-variant": "#93000c",
+              "on-surface-variant": "#cfc2d7",
+              "inverse-primary": "#8422dc",
+              "on-tertiary-container": "#ffd8d4",
+              "tertiary-fixed-dim": "#ffb4ab",
+              "on-tertiary": "#690006",
+              "tertiary-fixed": "#ffdad6",
+              "surface-container-highest": "#35343a",
+              "primary": "#dcb8ff",
+              "inverse-surface": "#e4e1e9",
+              "secondary-fixed": "#00fbfb",
+              "primary-fixed-dim": "#dcb8ff",
+              "on-secondary": "#003737",
+              "primary-container": "#8a2be2",
+              "on-background": "#e4e1e9",
+              "error-container": "#93000a",
+              "on-tertiary-fixed": "#410002",
+              "secondary-fixed-dim": "#00dddd",
+              "outline-variant": "#4c4354",
+              "surface-container-low": "#1b1b20",
+              "on-primary-container": "#eed9ff",
+              "surface-tint": "#dcb8ff",
+              "surface-dim": "#131318",
+              "error": "#ffb4ab",
+              "surface": "#131318",
+              "background": "#131318",
+              "on-error": "#690005",
+              "secondary-container": "#00fbfb",
+              "surface-container": "#1f1f25",
+              "surface-container-high": "#2a292f",
+              "outline": "#988ca0"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            background: rgba(31, 31, 37, 0.4);
+            backdrop-filter: blur(24px);
+            -webkit-backdrop-filter: blur(24px);
+        }
+        .tonal-transition {
+            background: linear-gradient(180deg, rgba(19, 19, 24, 0) 0%, rgba(19, 19, 24, 0.9) 100%);
+        }
+        .glow-violet {
+            box-shadow: 0 0 30px rgba(138, 43, 226, 0.3);
+        }
+        .map-underlay {
+            filter: grayscale(1) invert(0.9) brightness(0.4) contrast(1.2);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary/30">
+<!-- Top Navigation Anchor -->
+<header class="fixed top-0 w-full px-6 py-4 z-50 bg-transparent backdrop-blur-xl flex justify-between items-center w-full max-w-screen-xl mx-auto">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-purple-400 dark:text-purple-300" data-icon="signal_cellular_alt" style="">signal_cellular_alt</span>
+<h1 class="text-2xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-blue-400 font-['Space_Grotesk']" style=""><h1 class="text-2xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-blue-400 font-headline cursor-text" spellcheck="false" data-stitch-added-classes="cursor-text" style="--tw-scale-x: 1; --tw-scale-y: 1; --tw-pan-x: ; --tw-pan-y: ; --tw-pinch-zoom: ; --tw-scroll-snap-strictness: proximity; --tw-gradient-from-position: ; --tw-gradient-via-position: ; --tw-gradient-to-position: ; --tw-ordinal: ; --tw-slashed-zero: ; --tw-numeric-figure: ; --tw-numeric-spacing: ; --tw-numeric-fraction: ; --tw-ring-inset: ; --tw-ring-offset-width: 0px; --tw-ring-offset-color: #fff; --tw-ring-color: rgb(59 130 246 / 0.5); --tw-ring-offset-shadow: 0 0 #0000; --tw-ring-shadow: 0 0 #0000; --tw-shadow: 0 0 #0000; --tw-shadow-colored: 0 0 #0000; --tw-blur: ; --tw-brightness: ; --tw-contrast: ; --tw-grayscale: ; --tw-hue-rotate: ; --tw-invert: ; --tw-saturate: ; --tw-sepia: ; --tw-drop-shadow: ; --tw-backdrop-blur: ; --tw-backdrop-brightness: ; --tw-backdrop-contrast: ; --tw-backdrop-grayscale: ; --tw-backdrop-hue-rotate: ; --tw-backdrop-invert: ; --tw-backdrop-opacity: ; --tw-backdrop-saturate: ; --tw-backdrop-sepia: ; --tw-contain-size: ; --tw-contain-layout: ; --tw-contain-paint: ; --tw-contain-style: ; background-image: linear-gradient(to right, rgb(192, 132, 252), rgb(96, 165, 250)); --tw-gradient-from: #c084fc; --tw-gradient-to: #60a5fa; --tw-gradient-stops: #c084fc , #60a5fa; outline: none !important;">SafeHer</h1></h1>
+</div>
+<div class="flex items-center gap-4">
+<span class="text-slate-500 font-label text-[10px] tracking-widest uppercase" style="">LAT: 34.0522 N</span>
+<div class="w-10 h-10 rounded-full border border-white/10 overflow-hidden hover:opacity-80 transition-opacity cursor-pointer">
+<img alt="Profile" data-alt="close-up portrait of a professional man with neutral expression in soft studio lighting high-end aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuZy1JeD5wTPwaT-AtjpgJwXsSU4flsLCLbKldAfeV1gFUCQ4AGQ7h3Rh9GdanJsPBNX1D1pqav4aVr0VkyOeTR8gZhDp7C3cHmuaIbCMmO0zN5V9GpGdxl8-cUV2lgBSZ5No1vRoyRgQ8C7qr1cLclq3CT8gBod_ZmfnHTf2OnK97J-Nvzm5rfxSTRmwGcYXp5BIcghikv0SLy7lFTAqvGNxuGu9ccNgtURuiGFHn3CMw4jeRoB_juOc9FpZ8FJsllWn41WzjK4g" class="" style="">
+</div>
+</div>
+</header>
+<main class="relative min-h-screen pt-24 pb-40 px-6 overflow-x-hidden">
+<!-- Background Map Layer -->
+<div class="fixed inset-0 z-0 opacity-40">
+<img class="w-full h-full object-cover map-underlay" data-alt="abstract stylized dark city map with glowing white lines on charcoal background technical architectural feel" data-location="Los Angeles" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgfshjJ2bCFCkyOSa_9Nr8F6JFbmCoQTq4CF6IFLepIrHiB9_d1GaFITGShYcbYdjmpfyVBg9CZ0K2vFol9SspUepfTLc0IrqF0OK5P8sVBercBR8Gv23f1i2sbLbQwAz4dXBkIR323ZVtUT7l0EE4kMeCcJkcPxJ31_kxIMw8CVtOy5so9Gzro3rXK3VPLDgHCN5kUC3t5UZWPshu-LPHHWbDwtt0a1upneOtoR2qQVB6j6dz7nE-v_J7GYgcETvce-BiOVwbxxA" style="">
+<div class="absolute inset-0 bg-gradient-to-b from-surface via-transparent to-surface"></div>
+</div>
+<!-- Content Overlay -->
+<div class="relative z-10 max-w-lg mx-auto">
+<div class="mb-8">
+<p class="font-label text-secondary-fixed tracking-[0.2em] uppercase text-[10px] mb-2" style="">Emergency Services</p>
+<h2 class="text-4xl font-headline font-bold tracking-tight text-on-surface" style="">Nearby Help</h2>
+</div>
+<!-- Best Option Card (Tesla UI style) -->
+<div class="mb-10 relative">
+<div class="absolute -inset-1 bg-gradient-to-r from-primary-container to-secondary-container rounded-lg blur opacity-25"></div>
+<div class="relative glass-panel rounded-lg p-6 border border-white/10 glow-violet">
+<div class="flex justify-between items-start mb-6">
+<div>
+<span class="inline-block px-2 py-1 bg-primary-container/20 text-primary text-[10px] font-bold uppercase tracking-wider rounded mb-3 border border-primary/20" style="">Best Option Recommended</span>
+<h3 class="text-2xl font-headline font-bold" style="">St. Jude Medical</h3>
+</div>
+<div class="text-right">
+<p class="text-secondary-fixed font-headline text-xl font-bold" style="">1.2 km</p>
+<p class="text-slate-400 text-xs font-label" style="">4 min drive</p>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-6">
+<div class="bg-surface-container-low rounded-md p-3">
+<p class="text-[10px] font-label uppercase text-slate-500 mb-1" style="">ER Wait Time</p>
+<p class="text-secondary-fixed-dim font-headline font-medium" style="">8 MINS</p>
+</div>
+<div class="bg-surface-container-low rounded-md p-3">
+<p class="text-[10px] font-label uppercase text-slate-500 mb-1" style="">Availability</p>
+<div class="flex items-center gap-2">
+<div class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
+<p class="text-on-surface font-headline font-medium" style="">HIGH</p>
+</div>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="flex-1 bg-primary text-on-primary py-4 rounded-full font-bold text-sm flex items-center justify-center gap-2 hover:opacity-90 transition-all active:scale-95" style="">
+<span class="material-symbols-outlined text-lg" data-icon="call" style="">call</span>
+                            CALL NOW
+                        </button>
+<button class="flex-1 border border-primary/30 text-primary py-4 rounded-full font-bold text-sm flex items-center justify-center gap-2 hover:bg-primary/10 transition-all active:scale-95" style="">
+<span class="material-symbols-outlined text-lg" data-icon="near_me" style="">near_me</span>
+                            NAVIGATE
+                        </button>
+</div>
+</div>
+</div>
+<!-- List of Alternatives (Asymmetric Grid/Bento) -->
+<div class="space-y-4 mb-20">
+<p class="font-label text-slate-500 text-[10px] uppercase tracking-widest px-2 mb-4" style="">Other Nearby Facilities</p>
+<!-- Card 1 -->
+<div class="glass-panel border border-white/5 rounded-lg p-5 flex items-center gap-5 group hover:border-white/20 transition-all">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center shrink-0 border border-white/5">
+<span class="material-symbols-outlined text-slate-400" data-icon="local_hospital" style="">local_hospital</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<h4 class="font-headline font-semibold text-lg" style="">City General Hospital</h4>
+<span class="text-secondary-fixed text-sm font-headline" style="">3.8 km</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-yellow-500" data-icon="history" style="">history</span>
+<span class="text-[11px] text-slate-400" style="">22 min wait</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-primary" data-icon="share_location" style="">share_location</span>
+<span class="text-[11px] text-slate-400" style="">Share</span>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-600 group-hover:text-primary transition-colors" data-icon="chevron_right" style="">chevron_right</span>
+</div>
+<!-- Card 2 -->
+<div class="glass-panel border border-white/5 rounded-lg p-5 flex items-center gap-5 group hover:border-white/20 transition-all">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center shrink-0 border border-white/5">
+<span class="material-symbols-outlined text-slate-400" data-icon="emergency" style="">emergency</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<h4 class="font-headline font-semibold text-lg" style="">Metropolitan Clinic</h4>
+<span class="text-secondary-fixed text-sm font-headline" style="">5.1 km</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-green-500" data-icon="history" style="">history</span>
+<span class="text-[11px] text-slate-400" style="">5 min wait</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-primary" data-icon="share_location" style="">share_location</span>
+<span class="text-[11px] text-slate-400" style="">Share</span>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-600 group-hover:text-primary transition-colors" data-icon="chevron_right" style="">chevron_right</span>
+</div>
+<!-- Card 3 -->
+<div class="glass-panel border border-white/5 rounded-lg p-5 flex items-center gap-5 group hover:border-white/20 transition-all opacity-70">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest flex items-center justify-center shrink-0 border border-white/5">
+<span class="material-symbols-outlined text-slate-400" data-icon="medical_services" style="">medical_services</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between items-center mb-1">
+<h4 class="font-headline font-semibold text-lg" style="">Unity Urgent Care</h4>
+<span class="text-secondary-fixed text-sm font-headline" style="">6.4 km</span>
+</div>
+<div class="flex items-center gap-4">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[14px] text-red-500" data-icon="block" style="">block</span>
+<span class="text-[11px] text-red-400/70 uppercase font-bold tracking-tighter" style="">At Capacity</span>
+</div>
+</div>
+</div>
+<span class="material-symbols-outlined text-slate-600" data-icon="chevron_right" style="">chevron_right</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Emergency Floating Button -->
+<div class="fixed bottom-24 left-1/2 -translate-x-1/2 z-[60]">
+<button class="w-16 h-16 rounded-full bg-tertiary-container flex items-center justify-center shadow-[0_0_30px_rgba(202,0,22,0.4)] active:scale-90 duration-300 group border-4 border-surface" style="">
+<span class="material-symbols-outlined text-white text-3xl group-hover:scale-110 transition-transform" data-icon="sos" style="font-variation-settings: &quot;FILL&quot; 1;">sos</span>
+</button>
+<div class="absolute inset-0 rounded-full bg-tertiary/20 blur-xl animate-pulse -z-10"></div>
+</div>
+<!-- Bottom Navigation Shell -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-6 pb-8 pt-4 bg-slate-950/40 backdrop-blur-2xl rounded-t-[3rem] border-t border-white/10 shadow-[0_-10px_40px_rgba(138,43,226,0.15)]">
+<a class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-purple-300 transition-all scale-110 active:scale-90 duration-300" href="#" style="">
+<span class="material-symbols-outlined" data-icon="panorama_fish_eye" style="">panorama_fish_eye</span>
+</a>
+<a class="flex flex-col items-center justify-center text-purple-400 drop-shadow-[0_0_8px_rgba(138,43,226,0.8)] scale-110 active:scale-90 duration-300" href="#" style="">
+<span class="material-symbols-outlined" data-icon="explore" style="font-variation-settings: &quot;FILL&quot; 1;">explore</span>
+</a>
+<div class="w-12"></div> <!-- Spacer for FAB -->
+<a class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-purple-300 transition-all scale-110 active:scale-90 duration-300" href="#" style="">
+<span class="material-symbols-outlined" data-icon="hub" style="">hub</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-purple-300 transition-all scale-110 active:scale-90 duration-300" href="#" style="">
+<span class="material-symbols-outlined" data-icon="person" style="">person</span>
+</a>
+</nav>
+</body></html>
